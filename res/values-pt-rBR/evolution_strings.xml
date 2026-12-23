@@ -5,7 +5,7 @@
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <!-- Evolver -->
-    <string name="evolver_dashboard_title">The Evolver</string>
+    <string name="evolver_dashboard_title">HiruOS</string>
     <string name="evolver_dashboard_summary">Pixel no coração. Feito do seu jeito</string>
     <!-- Categories -->
     <string name="themes_title">Temas</string>
@@ -21,7 +21,7 @@
     <string name="power_menu_summary">Ações, tela de bloqueio</string>
     <string name="miscellaneous_title">Diversos</string>
     <string name="miscellaneous_summary">Central de falsificação, opções do desenvolvedor</string>
-    <string name="about_title">Evolution X</string>
+    <string name="about_title">HiruOS</string>
     <string name="about_summary">Sobre a nossa ROM</string>
     <string name="gestures_category_title">Gestos</string>
     <!-- Reorganized categories -->
@@ -496,7 +496,7 @@
     <string name="status_bar_logo_position_right">Direita</string>
     <string name="status_bar_logo_style_title">Estilo do logo</string>
     <string name="status_bar_logo_style_summary">Selecionar um logo personalizado para mostrar</string>
-    <string name="status_bar_logo_style_evolution">Evolution X</string>
+    <string name="status_bar_logo_style_evolution">HiruOS</string>
     <string name="status_bar_logo_style_android">Android</string>
     <string name="status_bar_logo_style_adidas">Adidas</string>
     <string name="status_bar_logo_style_alien">Alienígena</string>
@@ -1244,7 +1244,7 @@
     <string name="ts_verification_leaf_count">%1$d folha(s)</string>
     <string name="ts_verification_skip_count">%1$d pulado(s)</string>
     <string name="ts_fetch_keybox">Buscar a última keybox</string>
-    <string name="ts_fetch_keybox_summary">Baixar a keybox dos servidores da Evolution X</string>
+    <string name="ts_fetch_keybox_summary">Baixar a keybox dos servidores do HiruOS</string>
     <string name="ts_fetch_keybox_fetching">Buscando keybox…</string>
     <string name="ts_fetch_keybox_success">Última keybox obtida com sucesso</string>
     <string name="ts_fetch_keybox_failed">Falha na busca: %s</string>
@@ -1260,7 +1260,7 @@
     <string name="ts_expiring_soon_message">O certificado desta keybox expira em %1$s. Atualmente ainda passa na verificação de integridade, mas deixará de funcionar após expirar. Substituir agora pela keybox mais recente?</string>
     <string name="ts_expiry_unknown">data de validade desconhecida</string>
     <string name="ts_untrusted_root_title">Raiz de keybox não reconhecida</string>
-    <string name="ts_untrusted_root_message">Esta keybox possui uma cadeia de certificados com raiz em uma autoridade não reconhecida pela Evolution X. Ela ainda pode passar no teste de Integridade Forte em alguns dispositivos. Deseja mantê-la instalada ou substituí-la pela última keybox?</string>
+    <string name="ts_untrusted_root_message">Esta keybox possui uma cadeia de certificados com raiz em uma autoridade não reconhecida pelo HiruOS. Ela ainda pode passar no teste de Integridade Forte em alguns dispositivos. Deseja mantê-la instalada ou substituí-la pela última keybox?</string>
     <string name="ts_untrusted_root_keep">Manter</string>
     <string name="ts_untrusted_root_replace">Substituir</string>
     <!-- Revocation status -->
@@ -1519,13 +1519,13 @@
         <item quantity="other">Foram substituídas %1$d fontes de emoji nos dados dos apps. Os apps que usam emoji baixáveis agora voltam a usar os emoji do sistema.</item>
     </plurals>
     <!-- About -->
-    <string name="about_info">A Evolution X é uma ROM Android personalizada que visa replicar a experiência do Google Pixel com personalização adicional. Baseada no projeto LineageOS.</string>
+    <string name="about_info">HiruOS é uma ROM Android personalizada do Hirumisu, baseada em Android e no projeto LineageOS, feita para o Galaxy S20 FE (r8q).</string>
     <string name="about_website_title">Site</string>
     <string name="about_website_summary">Visite nosso site para atualizações</string>
     <string name="about_x_summary">Acompanhe nossas novidades no X</string>
     <string name="about_discord_summary">Converse conosco no Discord</string>
     <string name="about_github_summary">Navegue pelo nosso código no GitHub</string>
-    <string name="about_founders_title">Fundadores</string>
+    <string name="about_founders_title">Desenvolvedor principal</string>
     <string name="about_team_members_title">Membros da equipe</string>
     <string name="about_remembering_title">Em memória</string>
     <string name="about_current_maintainers_title">Mantenedores atuais</string>
@@ -1667,7 +1667,7 @@
     <string name="emoji_delete_download">Excluir download</string>
     <string name="emoji_catalog_error">Não foi possível carregar os estilos de emoji on-line. Verifique sua conexão.</string>
     <string name="emoji_catalog_retry">Tentar novamente</string>
-    <string name="emoji_picker_footer">Os estilos de emoji são baixados do repositório de temas da Evolution X e mantidos no dispositivo, para você alternar entre eles sem baixar novamente. Você também pode adicionar sua própria fonte de emoji .ttf de até 128 MB, por exemplo, de um módulo Magisk de emoji (system/fonts/NotoColorEmoji.ttf). Qualquer emoji que uma fonte não tenha continua vindo dos emoji do sistema.</string>
+    <string name="emoji_picker_footer">Os estilos de emoji são baixados do repositório de temas do HiruOS e mantidos no dispositivo, para você alternar entre eles sem baixar novamente. Você também pode adicionar sua própria fonte de emoji .ttf de até 128 MB, por exemplo, de um módulo Magisk de emoji (system/fonts/NotoColorEmoji.ttf). Qualquer emoji que uma fonte não tenha continua vindo dos emoji do sistema.</string>
     <string name="font_picker_footer">Os estilos de fonte fornecidos pelo sistema aparecem primeiro. Para usar a sua, toque em Adicionar fonte e escolha um arquivo .ttf ou .otf de até 64 MB, ou baixe uma do Google Fonts. Uma fonte personalizada é usada em todos os textos do sistema e dos apps que usam as fontes padrão da interface, e é necessário reiniciar para aplicá-la em todos os lugares.</string>
     <string name="online_fonts_footer">As fontes vêm do Google Fonts e são de uso gratuito. Toque em uma para baixá-la e visualizá-la, escolha outro estilo nos chips e toque em Aplicar. Apenas o estilo escolhido é instalado, e é necessário reiniciar para aplicá-lo em todos os lugares.</string>
     <string name="emoji_error_download">Não foi possível baixar a fonte de emoji. Verifique sua conexão e tente novamente.</string>

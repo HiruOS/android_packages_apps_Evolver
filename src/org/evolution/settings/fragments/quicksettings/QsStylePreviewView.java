@@ -338,6 +338,7 @@ public class QsStylePreviewView extends View {
         }
     }
 
+
     // Card: the wide Internet and Bluetooth tiles, then icon tiles that are rounded squares
     // when on and pills when off.
     private void drawCard(Canvas canvas, float top, float bottom) {

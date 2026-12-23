@@ -31,7 +31,7 @@ class ShadeLayoutPreference @JvmOverloads constructor(
     override fun onAttached() {
         super.onAttached()
         split = Settings.System.getIntForUser(
-            context.contentResolver, Settings.System.QS_DUAL_SHADE, 0,
+            context.contentResolver, Settings.System.QS_DUAL_SHADE, 1,
             UserHandle.USER_CURRENT) != 0
         notifyDependencyChange(shouldDisableDependents())
     }

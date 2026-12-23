@@ -129,6 +129,8 @@
                 android:id="@+id/qs_style_thumb_oneui_title"
                 style="@style/QsStylePreviewThumbTitle"
                 android:text="@string/qs_panel_style_oneui" />
+        
+
         </LinearLayout>
     </LinearLayout>
 </LinearLayout>

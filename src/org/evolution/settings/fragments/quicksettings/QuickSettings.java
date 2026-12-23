@@ -158,7 +158,7 @@ public class QuickSettings extends SettingsPreferenceFragment implements
         super.onResume();
         updatePanelStyleSummary();
         boolean split = Settings.System.getIntForUser(getContext().getContentResolver(),
-                Settings.System.QS_DUAL_SHADE, 0, UserHandle.USER_CURRENT) != 0;
+                Settings.System.QS_DUAL_SHADE, 1, UserHandle.USER_CURRENT) != 0;
         mShadeLayout.setSummary(split ? R.string.shade_layout_split
                 : R.string.shade_layout_combined);
     }
@@ -169,7 +169,7 @@ public class QuickSettings extends SettingsPreferenceFragment implements
             return;
         }
         final int style = Settings.System.getIntForUser(getContext().getContentResolver(),
-                Settings.System.QS_PANEL_STYLE, 0, UserHandle.USER_CURRENT);
+                Settings.System.QS_PANEL_STYLE, 2, UserHandle.USER_CURRENT);
         final String[] values = getResources().getStringArray(R.array.qs_panel_style_values);
         final String[] entries = getResources().getStringArray(R.array.qs_panel_style_entries);
         for (int i = 0; i < values.length && i < entries.length; i++) {

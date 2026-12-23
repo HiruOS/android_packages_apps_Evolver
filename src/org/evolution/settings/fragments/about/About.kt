@@ -106,12 +106,7 @@ class About : SettingsPreferenceFragment(), Preference.OnPreferenceChangeListene
         mAvatarLoader = GithubAvatarLoader.getInstance()
 
         val avatarMap = linkedMapOf(
-            "about_founder_1" to "joeyhuab",
-            "about_founder_3" to "RealAkito",
-            "about_member_1"  to "TechPanelGM",
-            "about_member_2"  to "AidanWarner97",
-            "about_member_3"  to "Onelots",
-            "about_member_5"  to "apelete",
+            "about_founder_1" to "hirumixx3",
         )
         for ((key, username) in avatarMap) {
             findPreference<Preference>(key)?.let {
@@ -159,54 +154,9 @@ class About : SettingsPreferenceFragment(), Preference.OnPreferenceChangeListene
     // -------------------------------------------------------------------------
 
     private fun loadCurrentMaintainers(notifySheet: Boolean = false) {
-        val cached = readCachedMaintainers()
-        val cachedUpdatedAt = mPrefs.getLong(PREF_LAST_UPDATED, 0L)
-        if (cached.isNotEmpty()) {
-            mCachedMaintainerList = cached
-            mCachedUpdatedAt = cachedUpdatedAt
-            setupTeamMemberPreferences(readCachedGithubToPaypal())
-        }
-
-        val hasCache = cached.isNotEmpty()
-        val anyStale = mTreeCaches.values.any { it.isStale }
-        if (hasCache && !anyStale && !notifySheet) return
-
-        mExecutor.execute {
-            // No usable cache (first run, old cache format, or every cached entry
-            // aged out of the active window): drop the conditional headers so a
-            // 304 can't leave us with an empty list.
-            if (!hasCache) mTreeCaches.values.forEach { it.invalidate() }
-            val result = fetchMaintainersFromOtaWithConditionalTree()
-            if (result == null) {
-                mTreeCaches.values.forEach { it.touchLastCheck() }
-                return@execute
-            }
-            if (result.notModified) {
-                mTreeCaches.values.forEach { it.touchLastCheck() }
-                if (notifySheet) {
-                    mMainHandler.post { refreshOpenSheet(mCachedMaintainerList) }
-                }
-                return@execute
-            }
-
-            val updatedAt = System.currentTimeMillis()
-            writeMaintainersCache(result.maintainers, result.githubToPaypal, updatedAt)
-            for ((branch, etag) in result.branchEtags) {
-                val lastModified = result.branchLastModified[branch] ?: ""
-                mTreeCaches[branch]?.write(etag, lastModified)
-            }
-
-            val finalMaintainers = result.maintainers
-            val finalGithubToPaypal = result.githubToPaypal
-
-            mMainHandler.post {
-                if (!isUiSafe()) return@post
-                mCachedMaintainerList = finalMaintainers
-                mCachedUpdatedAt = updatedAt
-                setupTeamMemberPreferences(finalGithubToPaypal)
-                if (notifySheet) refreshOpenSheet(finalMaintainers)
-            }
-        }
+        // HiruOS: sem busca de maintainers no OTA da Evolution X.
+        // Categoria removida da tela; funcao mantida como no-op seguro.
+        return
     }
 
     private fun refreshOpenSheet(maintainers: List<MaintainerInfo>) {
@@ -221,20 +171,10 @@ class About : SettingsPreferenceFragment(), Preference.OnPreferenceChangeListene
     // -------------------------------------------------------------------------
 
     private fun setupTeamMemberPreferences(githubToPaypal: Map<String, String>) {
-        val hardcodedDonate = mapOf(
-            "joeyhuab"      to "https://linktr.ee/joeyhuab",
-            "realakito"     to "https://t.me/RealAkito",
-            "aidanwarner97" to "https://linktr.ee/aidanlw",
-            "apelete"       to "https://www.linkedin.com/posts/apelete_evolutionx-activity-7429791532091797504-ND3i",
-        )
+        val hardcodedDonate = emptyMap<String, String>()
 
         val teamGithubMap = linkedMapOf(
-            "about_founder_1" to "joeyhuab",
-            "about_founder_3" to "RealAkito",
-            "about_member_1"  to "TechPanelGM",
-            "about_member_2"  to "AidanWarner97",
-            "about_member_3"  to "Onelots",
-            "about_member_5"  to "apelete",
+            "about_founder_1" to "hirumixx3",
         )
 
         for ((prefKey, github) in teamGithubMap) {

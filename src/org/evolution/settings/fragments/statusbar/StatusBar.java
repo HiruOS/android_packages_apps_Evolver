@@ -154,7 +154,7 @@ public class StatusBar extends SettingsPreferenceFragment implements
         mQuickPulldown.setOnPreferenceChangeListener(this);
         updateQuickPulldownSummary(mQuickPulldown.getIntValue(0));
         if (Settings.System.getIntForUser(getContext().getContentResolver(),
-                Settings.System.QS_DUAL_SHADE, 0, UserHandle.USER_CURRENT) != 0) {
+                Settings.System.QS_DUAL_SHADE, 1, UserHandle.USER_CURRENT) != 0) {
             mQuickPulldown.setEnabled(false);
             mQuickPulldown.setSummary(R.string.shade_layout_quick_pulldown_unavailable);
         }

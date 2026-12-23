@@ -72,7 +72,16 @@ public class NavigationBarIcons extends SettingsPreferenceFragment {
     private RecyclerView mRecyclerView;
     private Adapter mAdapter;
     private ThemeUtils mThemeUtils;
-    private String mCategory = "android.theme.customization.navbar";
+    protected String category() { return "android.theme.customization.navbar"; }
+    protected String targetPackage() {
+        return Utils.isPackageInstalled(getContext(), "com.google.android.apps.nexuslauncher", false)
+                ? "com.google.android.apps.nexuslauncher" : "com.android.launcher3";
+    }
+    protected String[] previewDrawables() {
+        return new String[] {"ic_sysbar_back", "ic_sysbar_home", "ic_sysbar_recent"};
+    }
+    protected int titleRes() { return R.string.themes_navigation_bar_icons_title; }
+    private String mCategory;
 
     private List<String> mPkgs;
     private String mLauncherPackage;
@@ -80,13 +89,12 @@ public class NavigationBarIcons extends SettingsPreferenceFragment {
     @Override
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        getActivity().setTitle(R.string.themes_navigation_bar_icons_title);
+        getActivity().setTitle(titleRes());
+        mCategory = category();
 
         mThemeUtils = ThemeUtils.getInstance(getActivity());
 
-        mLauncherPackage = Utils.isPackageInstalled(getContext(), "com.google.android.apps.nexuslauncher", false)
-                ? "com.google.android.apps.nexuslauncher"
-                : "com.android.launcher3";
+        mLauncherPackage = targetPackage();
 
         mPkgs = mThemeUtils.getOverlayPackagesForCategory(mCategory, mLauncherPackage);
     }
@@ -179,10 +187,11 @@ public class NavigationBarIcons extends SettingsPreferenceFragment {
         // Runs in the background: the icons come from the overlay's resources.
         private Preview loadPreview(String navPkg) {
             try {
+                String[] d = previewDrawables();
                 return new Preview(
-                        getDrawable(context, navPkg, "ic_sysbar_back"),
-                        getDrawable(context, navPkg, "ic_sysbar_home"),
-                        getDrawable(context, navPkg, "ic_sysbar_recent"),
+                        getDrawable(context, navPkg, d[0]),
+                        getDrawable(context, navPkg, d[1]),
+                        getDrawable(context, navPkg, d[2]),
                         mLauncherPackage.equals(navPkg) ? "Default" : getLabel(context, navPkg));
             } catch (RuntimeException e) {
                 return null;
@@ -263,7 +272,7 @@ public class NavigationBarIcons extends SettingsPreferenceFragment {
             PackageManager pm = context.getPackageManager();
             Resources res = pm.getResourcesForApplication(pkg);
             int resId = res.getIdentifier(drawableName, "drawable", pkg);
-            return res.getDrawable(resId);
+            return resId == 0 ? null : res.getDrawable(resId);
         }
         catch (PackageManager.NameNotFoundException e) {
             e.printStackTrace();

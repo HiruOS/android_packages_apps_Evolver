@@ -103,7 +103,7 @@
 
     <!-- Themes/Boot animation -->
    <string-array name="themes_boot_animation_entries">
-        <item>Evolution X</item>
+        <item>HiruOS</item>
         <item>AOKP</item>
         <item>CyanogenMod</item>
         <item>ctOS</item>
@@ -111,8 +111,8 @@
         <item>Dirty Unicorns</item>
         <item>Google</item>
         <item>PAC-ROM</item>
-        <item>Prism (Evolution X)</item>
-        <item>Dynamic Prism (Evolution X)</item>
+        <item>HiruOS Prism</item>
+        <item>HiruOS Neon</item>
         <item>Resurrection Remix</item>
         <item>SlimRoms</item>
         <item>Valorant</item>
@@ -1029,6 +1029,7 @@
         <item>5</item>
         <item>6</item>
         <item>7</item>
+        <item>8</item>
     </string-array>
 
     <!-- Plug-in charging animation -->

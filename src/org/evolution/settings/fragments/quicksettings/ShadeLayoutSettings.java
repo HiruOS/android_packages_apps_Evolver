@@ -28,7 +28,7 @@ public class ShadeLayoutSettings extends SettingsPreferenceFragment {
     public static void reset(Context context) {
         ContentResolver resolver = context.getContentResolver();
         Settings.System.putIntForUser(resolver,
-                Settings.System.QS_DUAL_SHADE, 0, UserHandle.USER_CURRENT);
+                Settings.System.QS_DUAL_SHADE, 1, UserHandle.USER_CURRENT);
         Settings.System.putIntForUser(resolver,
                 Settings.System.QS_DUAL_SHADE_SWIPE_AREA, 25, UserHandle.USER_CURRENT);
     }

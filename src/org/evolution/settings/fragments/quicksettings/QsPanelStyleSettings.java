@@ -83,7 +83,7 @@ public class QsPanelStyleSettings extends SettingsPreferenceFragment implements
         addRemixLooks(resolver);
 
         final int panelStyle = Settings.System.getIntForUser(resolver,
-                Settings.System.QS_PANEL_STYLE, 0, UserHandle.USER_CURRENT);
+                Settings.System.QS_PANEL_STYLE, 2, UserHandle.USER_CURRENT);
         updatePanelStylePrefs(panelStyle);
         bindStyleThumbs(resolver, panelStyle);
     }
@@ -103,7 +103,7 @@ public class QsPanelStyleSettings extends SettingsPreferenceFragment implements
         mQsStylePreview.setRemixLook(Settings.System.getIntForUser(resolver,
                 KEY_QS_REMIX_STYLE, QsStylePreviewView.LOOK_STOCK, UserHandle.USER_CURRENT));
         mQsStylePreview.setStyle(Settings.System.getIntForUser(resolver,
-                Settings.System.QS_PANEL_STYLE, 0, UserHandle.USER_CURRENT));
+                Settings.System.QS_PANEL_STYLE, 2, UserHandle.USER_CURRENT));
     }
 
     // One row per look, each drawn with its own preview, so a look can be told apart without

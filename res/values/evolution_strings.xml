@@ -5,7 +5,7 @@
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <!-- Evolver -->
-    <string name="evolver_dashboard_title">The Evolver</string>
+    <string name="evolver_dashboard_title">HiruOS</string>
     <string name="evolver_dashboard_summary">Pixel at heart. Yours by design</string>
 
     <!-- Categories -->
@@ -22,7 +22,7 @@
     <string name="power_menu_summary">Actions, lock screen</string>
     <string name="miscellaneous_title">Miscellaneous</string>
     <string name="miscellaneous_summary">Spoofing hub, developer options</string>
-    <string name="about_title">Evolution X</string>
+    <string name="about_title">HiruOS</string>
     <string name="about_summary">About our ROM</string>
     <string name="gestures_category_title">Gestures</string>
 
@@ -548,7 +548,7 @@
     <string name="status_bar_logo_position_right">Right</string>
     <string name="status_bar_logo_style_title">Logo style</string>
     <string name="status_bar_logo_style_summary">Select a custom logo to display</string>
-    <string name="status_bar_logo_style_evolution">Evolution X</string>
+    <string name="status_bar_logo_style_evolution">HiruOS</string>
     <string name="status_bar_logo_style_android">Android</string>
     <string name="status_bar_logo_style_adidas">Adidas</string>
     <string name="status_bar_logo_style_alien">Alien</string>
@@ -1343,7 +1343,7 @@
     <string name="ts_verification_leaf_count">%1$d leaf</string>
     <string name="ts_verification_skip_count">%1$d skip</string>
     <string name="ts_fetch_keybox">Fetch latest keybox</string>
-    <string name="ts_fetch_keybox_summary">Download keybox from Evolution X servers</string>
+    <string name="ts_fetch_keybox_summary">Download keybox from HiruOS servers</string>
     <string name="ts_fetch_keybox_fetching">Fetching keybox…</string>
     <string name="ts_fetch_keybox_success">Latest keybox fetched successfully</string>
     <string name="ts_fetch_keybox_failed">Fetch failed: %s</string>
@@ -1360,7 +1360,7 @@
     <string name="ts_expiring_soon_message">This keybox\'s certificate expires on %1$s. It currently passes integrity but will stop working after expiry. Replace it now with the latest keybox?</string>
     <string name="ts_expiry_unknown">unknown expiry</string>
     <string name="ts_untrusted_root_title">Unrecognized keybox root</string>
-    <string name="ts_untrusted_root_message">This keybox has a certificate chain rooted at an authority not recognized by Evolution X. It may still pass Strong Integrity on some devices. Keep it installed or replace it with the latest keybox?</string>
+    <string name="ts_untrusted_root_message">This keybox has a certificate chain rooted at an authority not recognized by HiruOS. It may still pass Strong Integrity on some devices. Keep it installed or replace it with the latest keybox?</string>
     <string name="ts_untrusted_root_keep">Keep</string>
     <string name="ts_untrusted_root_replace">Replace</string>
 
@@ -1634,7 +1634,7 @@
     <string name="theme_customization_icon_pack_summary">Set custom icon pack style</string>
 
     <!-- About -->
-    <string name="about_info">Evolution X is a custom Android ROM that aims to replicate the Google Pixel experience with added customization. Based on the LineageOS Project.</string>
+    <string name="about_info">HiruOS is a custom Android ROM by Hirumisu, based on Android and the LineageOS Project, made for the Galaxy S20 FE (r8q).</string>
     <string name="about_website_title">Website</string>
     <string name="about_website_summary">Visit our site for updates</string>
     <string name="about_x_title" translatable="false">X</string>
@@ -1643,19 +1643,15 @@
     <string name="about_discord_summary">Chat with us on Discord</string>
     <string name="about_github_title" translatable="false">GitHub</string>
     <string name="about_github_summary">Browse our code on GitHub</string>
-    <string name="about_founders_title">Founders</string>
+    <string name="about_founders_title">Desenvolvedor principal</string>
     <string name="about_team_members_title">Team members</string>
     <string name="about_remembering_title">Remembering</string>
-    <string name="about_founder_1_title" translatable="false">Joey</string>
-    <string name="about_founder_1_summary" translatable="false">Founder / Lead Developer</string>
+    <string name="about_founder_1_title" translatable="false">Hirumisu</string>
+    <string name="about_founder_1_summary" translatable="false">Dev principal — criador do HiruOS</string>
     <string name="about_founder_3_title" translatable="false">Akito Mizukito</string>
     <string name="about_founder_3_summary" translatable="false">Co-founder / Project Manager</string>
-    <string name="about_member_1_title" translatable="false">TechPanelGM</string>
-    <string name="about_member_1_summary" translatable="false">Project Manager / Maintainer</string>
-    <string name="about_member_2_title" translatable="false">Aidan Warner</string>
-    <string name="about_member_2_summary" translatable="false">Infrastructure Manager</string>
-    <string name="about_member_3_title" translatable="false">Onelots</string>
-    <string name="about_member_3_summary" translatable="false">Maintainer relations / Maintainer</string>
+    <string name="about_member_3_title" translatable="false">M</string>
+    <string name="about_member_3_summary" translatable="false">Equipe HiruOS</string>
     <string name="about_member_4_title" translatable="false">Manidweep</string>
     <string name="about_member_4_summary" translatable="false">Maintainer relations / Maintainer</string>
     <string name="about_member_5_title" translatable="false">Apelete Seketeli</string>
@@ -1813,7 +1809,7 @@
     <string name="emoji_delete_download">Delete download</string>
     <string name="emoji_catalog_error">Couldn\'t load the online emoji styles. Check your connection.</string>
     <string name="emoji_catalog_retry">Retry</string>
-    <string name="emoji_picker_footer">Emoji styles are downloaded from Evolution X\'s theme repository and kept on the device, so you can switch between them without downloading again. You can also add your own .ttf emoji font of up to 128 MB, for example from an emoji Magisk module (system/fonts/NotoColorEmoji.ttf). Any emoji a font lacks still come from the system emoji.</string>
+    <string name="emoji_picker_footer">Emoji styles are downloaded from HiruOS\'s theme repository and kept on the device, so you can switch between them without downloading again. You can also add your own .ttf emoji font of up to 128 MB, for example from an emoji Magisk module (system/fonts/NotoColorEmoji.ttf). Any emoji a font lacks still come from the system emoji.</string>
     <string name="font_picker_footer">Font styles provided by the system are listed first. To use your own, tap Add font and choose a .ttf or .otf file of up to 64 MB, or download one from Google Fonts. A custom font is used for all system and app text that uses the standard UI fonts, and a reboot is needed to apply it everywhere.</string>
     <string name="online_fonts_footer">Fonts come from Google Fonts and are free to use. Tap one to download and preview it, pick another style with the chips, then tap Apply. Only the chosen style is installed, and a reboot is needed to apply it everywhere.</string>
     <string name="emoji_error_download">Couldn\'t download the emoji font. Check your connection and try again.</string>

@@ -19,7 +19,7 @@
         android:title="@string/qs_panel_style_title"
         android:entries="@array/qs_panel_style_entries"
         android:entryValues="@array/qs_panel_style_values"
-        android:defaultValue="0" />
+        android:defaultValue="2" />
 
     <!-- The rows of the looks are added by QsPanelStyleSettings. -->
     <PreferenceCategory
